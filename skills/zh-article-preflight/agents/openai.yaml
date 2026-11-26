@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文文章排版检查"
+  short_description: "检查中文文章的留白、标题、图表和跳转，并按发布平台核对阅读效果"
+  default_prompt: "用 $zh-article-preflight 检查这篇文章的排版，列出问题所在段落和建议，先不改稿。"
